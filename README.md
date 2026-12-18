@@ -1,2 +1,2 @@
 # Git Practice
-Repository for learning Git and version control.
+This repository contains Git laboratory exercises.
