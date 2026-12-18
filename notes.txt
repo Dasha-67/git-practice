@@ -1,1 +1,1 @@
-Git laboratory work 2: Branching
+Git laboratory work 4: Advanced Git operations
