@@ -1,0 +1,2 @@
+Git laboratory work 6: Collaboration
+This file was added to practice working with remote repositories.
